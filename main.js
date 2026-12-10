@@ -23,8 +23,6 @@ document.addEventListener('click', (e) => {
   }
   if (e.target.closest('.close, [data-close]')) e.target.closest('dialog').close();
   if (e.target.closest('dialog.menu a')) e.target.closest('dialog').close();
-  // Placeholder links stay put until the real URL replaces "#".
-  if (e.target.closest('a[data-slot][href="#"]')) e.preventDefault();
 });
 
 /* Forms */
