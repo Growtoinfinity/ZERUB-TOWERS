@@ -43,7 +43,14 @@ document.addEventListener('submit', (e) => {
   const seen = { full_name: val('name') || [val('first'), val('last')].filter(Boolean).join(' '), email: val('email'), phone: us(val('phone')) };
   for (const k in seen) if (seen[k]) lead[k] = seen[k];
   if (Object.keys(lead).length) sessionStorage.setItem('lead', JSON.stringify(lead));
-  if (form.dataset.next) location.assign(form.dataset.next);
+  if (form.dataset.popup) {
+    // Open that popup with the address typed here already in it (closing this one first if it is itself a popup).
+    const popup = document.getElementById(form.dataset.popup);
+    $('[name=address]', popup).value = address.value;
+    form.closest('dialog')?.close();
+    popup.showModal();
+    popup.scrollTop = 0;
+  } else if (form.dataset.next) location.assign(form.dataset.next);
   else if (form.dataset.success) {
     form.hidden = true;
     $(form.dataset.success).hidden = false;

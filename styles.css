@@ -58,6 +58,7 @@ dialog::backdrop{background:rgba(34,32,31,.75)}
 dialog h2{font-size:32px;margin-bottom:12px}
 dialog p{margin-bottom:16px}
 dialog .btn{width:100%}
+#sell .btn{position:sticky;bottom:12px;box-shadow:0 6px 24px rgba(34,32,31,.25)}
 .close{position:absolute;top:8px;right:8px;width:48px;height:48px;background:none;border:0;font-size:32px;line-height:1;cursor:pointer;color:inherit}
 
 /* header */
@@ -152,13 +153,6 @@ section.pad{padding:112px 0}
 .badge-icon{width:60px;height:60px;border-radius:50%;background:var(--brick);color:var(--white);display:flex;align-items:center;justify-content:center}
 .service h3{font-size:30px}
 .service>p{font-size:19px}
-.service .btn{margin-top:auto}
-
-.lender{max-width:960px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;border:2px solid var(--ink);border-radius:20px;padding:40px}
-.lender h3{font-size:30px;margin-bottom:12px}
-.lender>div+div{border-left:1px solid var(--line);padding-left:40px}
-.lender p{margin-bottom:14px}
-.lender a:not(.btn){overflow-wrap:anywhere;color:var(--brick);font-weight:600}
 
 .listing{padding:0;overflow:hidden;position:relative}
 .listing .photo{display:block;width:100%;height:auto;object-fit:cover;object-position:left bottom;border-bottom:1px solid var(--line)}
@@ -172,10 +166,6 @@ section.pad{padding:112px 0}
 
 .town{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .town .photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.credits{margin-top:28px;font-size:15px;color:var(--muted)}
-.credits summary{cursor:pointer;font-weight:600;min-height:48px;display:inline-flex;align-items:center}
-.credits ul{list-style:none;display:grid;gap:4px}
-.credits a{color:var(--brick)}
 .town>div{padding:20px 22px 24px;font-size:16px;line-height:1.5}
 .town h3{font-size:26px}
 .town .tagline{color:var(--brick);font-weight:700;margin:2px 0 12px}
@@ -216,6 +206,7 @@ section.pad{padding:112px 0}
 .site-footer li a{display:inline-block;padding:6px 0;text-decoration:none;color:#E9E2DA}
 .site-footer li a:hover{color:var(--gold)}
 .site-footer h3{font-size:20px;margin-bottom:14px;color:var(--gold)}
+.site-footer p a{overflow-wrap:anywhere}
 .motto{font:800 26px/1.2 var(--display);margin-top:20px}
 .socials{display:flex;gap:4px;margin-top:16px}
 .socials a{width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%}
@@ -241,8 +232,6 @@ body.funnel-page{background:var(--wash)}
 .progress{position:absolute;top:0;left:0;height:6px;background:var(--gold);width:var(--to);animation:fill .35s ease-out}
 .funnel-footer{text-align:center;padding:0 24px 36px;font-size:15px;color:var(--muted)}
 .funnel-footer p{margin:0 auto}
-.funnel .lender{grid-template-columns:1fr;margin-top:32px;padding:28px}
-.funnel .lender>div+div{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}
 @keyframes slide{from{transform:translateX(40px);opacity:0}}
 @keyframes fill{from{width:var(--from)}}
 
@@ -273,18 +262,17 @@ body.funnel-page{background:var(--wash)}
   .num{font-size:48px}
   .step{font-size:56px}
   section.pad{padding:72px 0}
-  .s55,.s45,.g2,.g3,.g4,.lender,.steps{grid-template-columns:minmax(0,1fr)}
+  .s55,.s45,.g2,.g3,.g4,.steps{grid-template-columns:minmax(0,1fr)}
   .split{gap:48px}
   .steps{gap:32px}
   .hero{min-height:0;padding:48px 0 64px;background:#B3261E}
   .portrait{margin:0 auto;max-width:340px}
   .about-image{order:-1}
   .logo small{display:none}
-  .card,.service,.lender{padding:26px}
+  .card,.service{padding:26px}
   .listing,.town{padding:0}
   .funnel .card{padding:32px 22px}
   .funnel .card iframe{margin-inline:-22px;width:calc(100% + 44px)!important;max-width:none}.calendar iframe{margin-inline:-26px;width:calc(100% + 52px)!important;max-width:none}
-  .lender>div+div{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}
   .stats .wrap{grid-template-columns:1fr 1fr;row-gap:24px}
   .stats .wrap>div:nth-child(3){border:0}
   .strip .eyebrow{width:100%}
