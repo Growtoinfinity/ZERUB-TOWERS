@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your guide is ready | Zerub Towers</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js" defer></script>
+</head>
+<body class="funnel-page">
+<main class="funnel">
+<div class="card">
+<p class="eyebrow">It's yours</p>
+<h1>Your guide is ready.</h1>
+<a class="btn primary full pin" href="/assets/docs/central-maryland-buyer-roadmap.pdf" download>Download the Buyer Guide</a>
+<h3>Prefer to talk first?</h3>
+<form class="call-req" method="post" data-success="#call-ok">
+<p>Pick a time that suits you and John will call you then.</p>
+<fieldset><legend>Best day</legend><div class="tiles"><label><input type="radio" name="day" value="Weekday"><span>Weekday</span></label><label><input type="radio" name="day" value="Saturday"><span>Saturday</span></label><label><input type="radio" name="day" value="Sunday"><span>Sunday</span></label></div></fieldset>
+<fieldset><legend>Best time</legend><div class="tiles"><label><input type="radio" name="time" value="Morning"><span>Morning</span></label><label><input type="radio" name="time" value="Midday"><span>Midday</span></label><label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening"><span>Evening</span></label></div></fieldset>
+<div class="field"><label for="call-name">Name</label><input id="call-name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="call-phone">Phone</label><input id="call-phone" name="phone" type="tel" autocomplete="tel" required></div>
+<label class="consent"><input type="checkbox" name="sms">Yes, John can call and text me about my request. Msg &amp; data rates may apply. Reply STOP to opt out.</label>
+<button class="btn primary full">Request My Call</button>
+</form>
+<p id="call-ok" class="call-ok" role="status" hidden>Got it! John will call you at the time you picked. Need him sooner? Call or text <a href="tel:4438898013">(443) 889-8013</a>.</p>
+</div>
+</main>
+</body>
+</html>

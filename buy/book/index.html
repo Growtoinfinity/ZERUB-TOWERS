@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pick a time for your call | Zerub Towers</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js" defer></script>
+</head>
+<body class="funnel-page">
+<main class="funnel">
+<div class="card">
+<div class="progress" style="--from:50%;--to:100%" role="progressbar" aria-label="Progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+<p class="eyebrow">Step 2 of 2</p>
+<h1>You're almost done. Pick a time for your call.</h1>
+<p>It takes 15 minutes. It's free. Here's what we'll cover.</p>
+<ul class="checks" style="margin-bottom:28px"><li>Your goal, your budget and your timeline</li><li>Your first steps: pre-approval and down-payment help</li><li>How we find the right home and make a strong offer</li></ul>
+<!-- A HighLevel calendar embed can replace this form. Until then it only records a preferred day and time: it does not check availability or carry over the contact details from step 1. -->
+<form method="post" data-next="/buy/confirmed">
+<div class="field"><label for="day">Pick a day</label><input id="day" name="day" type="date" required></div>
+<fieldset><legend>Best time</legend><div class="tiles"><label><input type="radio" name="time" value="Morning" required><span>Morning</span></label><label><input type="radio" name="time" value="Midday"><span>Midday</span></label><label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening"><span>Evening</span></label></div></fieldset>
+<button class="btn primary full pin">Book My Call</button>
+</form>
+<p class="small" style="margin-top:12px">Rather talk now? Call or text me at <a href="tel:4438898013">(443) 889-8013</a>.</p>
+</div>
+</main>
+</body>
+</html>

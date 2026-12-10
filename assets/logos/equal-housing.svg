@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Equal Housing Opportunity" fill="currentColor">
+  <path d="M50 4 4 28v8h8v32h76V36h8v-8zm0 8 34 18v30H16V30z"/>
+  <rect x="32" y="36" width="36" height="7"/>
+  <rect x="32" y="49" width="36" height="7"/>
+  <text x="50" y="82" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">EQUAL HOUSING</text>
+  <text x="50" y="96" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">OPPORTUNITY</text>
+</svg>
