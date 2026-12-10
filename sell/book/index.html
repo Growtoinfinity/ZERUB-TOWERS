@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="/styles.css">
 <script src="/main.js" defer></script>
 </head>
-<body class="funnel-page">
+<body class="funnel-page" data-intent="Selling a home">
 <main class="funnel">
 <div class="card">
 <div class="progress" style="--from:50%;--to:100%" role="progressbar" aria-label="Progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
@@ -18,14 +18,8 @@
 <h1>You're almost done. Pick a time for your call.</h1>
 <p>I prepare your number by hand, so pick tomorrow or later. The call takes 15 minutes. Here's what we'll cover.</p>
 <ul class="checks" style="margin-bottom:28px"><li>Your home's value, and the recent sales behind it</li><li>A price that fits your timeline</li><li>How I'd market it: pro photos, video and online exposure</li></ul>
-<!-- A HighLevel calendar embed can replace this form. Until then it only records a preferred day and time: it does not check availability or carry over the contact details from step 1 (only the address). -->
-<form method="post" data-next="/sell/confirmed">
-<p id="address-row" hidden>Property: <span></span> <button type="button" class="textlink">Edit</button></p>
-<div class="field" id="address-field"><label for="address">Property address</label><input id="address" name="address" autocomplete="street-address" placeholder="Enter your property address"></div>
-<div class="field"><label for="day">Pick a day</label><input id="day" name="day" type="date" required></div>
-<fieldset><legend>Best time</legend><div class="tiles"><label><input type="radio" name="time" value="Morning" required><span>Morning</span></label><label><input type="radio" name="time" value="Midday"><span>Midday</span></label><label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening"><span>Evening</span></label></div></fieldset>
-<button class="btn primary full pin">Book My Call</button>
-</form>
+<iframe src="https://api.leadconnectorhq.com/widget/booking/h5A77p6lVavDv7m02ro1" title="Pick a time for your call" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="h5A77p6lVavDv7m02ro1_1796902994338"></iframe>
+<script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
 <p class="small" style="margin-top:12px">Rather talk now? Call or text me at <a href="tel:4438898013">(443) 889-8013</a>.</p>
 </div>
 </main>

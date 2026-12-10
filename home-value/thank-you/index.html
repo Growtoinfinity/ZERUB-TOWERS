@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="/styles.css">
 <script src="/main.js" defer></script>
 </head>
-<body class="funnel-page">
+<body class="funnel-page" data-intent="Selling a home">
 <main class="funnel">
 <div class="card">
 <p class="eyebrow">You're all set</p>
@@ -18,16 +18,8 @@
 <p>I'm reviewing recent sales near your home right now. Expect your report within 24 hours.</p>
 <h3>Want to talk it through?</h3>
 <p>Book a quick 15-minute call and I'll walk you through your number.</p>
-<form class="call-req" method="post" data-success="#call-ok">
-<p>Pick a time that suits you and John will call you then.</p>
-<fieldset><legend>Best day</legend><div class="tiles"><label><input type="radio" name="day" value="Weekday"><span>Weekday</span></label><label><input type="radio" name="day" value="Saturday"><span>Saturday</span></label><label><input type="radio" name="day" value="Sunday"><span>Sunday</span></label></div></fieldset>
-<fieldset><legend>Best time</legend><div class="tiles"><label><input type="radio" name="time" value="Morning"><span>Morning</span></label><label><input type="radio" name="time" value="Midday"><span>Midday</span></label><label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening"><span>Evening</span></label></div></fieldset>
-<div class="field"><label for="call-name">Name</label><input id="call-name" name="name" autocomplete="name" required></div>
-<div class="field"><label for="call-phone">Phone</label><input id="call-phone" name="phone" type="tel" autocomplete="tel" required></div>
-<label class="consent"><input type="checkbox" name="sms">Yes, John can call and text me about my request. Msg &amp; data rates may apply. Reply STOP to opt out.</label>
-<button class="btn primary full">Request My Call</button>
-</form>
-<p id="call-ok" class="call-ok" role="status" hidden>Got it! John will call you at the time you picked. Need him sooner? Call or text <a href="tel:4438898013">(443) 889-8013</a>.</p>
+<iframe src="https://api.leadconnectorhq.com/widget/booking/h5A77p6lVavDv7m02ro1" title="Book a 15-minute call" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="h5A77p6lVavDv7m02ro1_1796902994338"></iframe>
+<script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
 <p><a class="textlink" href="/">Back to homepage</a></p>
 </div>
 </main>

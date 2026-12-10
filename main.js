@@ -35,6 +35,14 @@ document.addEventListener('submit', (e) => {
   e.preventDefault();
   const address = form.elements.address;
   if (address) sessionStorage.setItem('address', address.value);
+  // Contact details for the booking calendar's prefill (see "Calendar prefill" below).
+  const val = (n) => (form.elements[n]?.value || '').trim();
+  const lead = JSON.parse(sessionStorage.getItem('lead') || '{}');
+  // The widget guesses a bare number's country from the visitor's location, so give US numbers their +1.
+  const us = (p) => { const d = p.replace(/\D/g, ''); return p[0] !== '+' && (d.length === 10 || (d.length === 11 && d[0] === '1')) ? '+1' + d.slice(-10) : p; };
+  const seen = { full_name: val('name') || [val('first'), val('last')].filter(Boolean).join(' '), email: val('email'), phone: us(val('phone')) };
+  for (const k in seen) if (seen[k]) lead[k] = seen[k];
+  if (Object.keys(lead).length) sessionStorage.setItem('lead', JSON.stringify(lead));
   if (form.dataset.next) location.assign(form.dataset.next);
   else if (form.dataset.success) {
     form.hidden = true;
@@ -56,6 +64,24 @@ if (addressRow && carried) {
     field.hidden = false;
     $('input', field).focus();
   });
+}
+
+/* Calendar prefill: the GHL booking widget fills its form from this page's URL query string,
+   so put the contact details typed earlier into the URL, then take them out again. */
+// ponytail: fixed 10 s delay; a widget slower than that just isn't prefilled. Listen for its fetch-query-params message if that matters.
+const saved = JSON.parse(sessionStorage.getItem('lead') || '{}');
+// The calendar's "What brings you here today?" question: preselect it from the page (data-intent on <body>).
+// That key is the widget's own name for the question, so it changes if the question is renamed in GHL.
+if (document.body.dataset.intent) saved['what_brings_you_here_today?'] = document.body.dataset.intent;
+if ($('iframe[src*="/widget/booking/"]') && Object.keys(saved).length) {
+  const url = new URL(location.href);
+  for (const k in saved) url.searchParams.set(k, saved[k]);
+  history.replaceState(null, '', url);
+  setTimeout(() => {
+    const now = new URL(location.href);
+    for (const k in saved) now.searchParams.delete(k);
+    history.replaceState(null, '', now);
+  }, 10000);
 }
 
 /* Year */
